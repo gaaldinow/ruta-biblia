@@ -1,7 +1,1 @@
-// Links de checkout Cakto (preencher). Fluxo: front -> up1 -> (no) down -> up2 -> up3 -> gracias
-window.RUTA = {
-  CHECKOUT: { up1:'#', down:'#', up2:'#', up3:'#' },
-  NEXT: { up1:'up2.html', down:'up2.html', up2:'up3.html', up3:'gracias.html' },
-  DECLINE: { up1:'downsell.html', down:'up2.html', up2:'up3.html', up3:'gracias.html' },
-  ACCESS_URL: 'acceso.html'
-};
+window.RUTA = { CHECKOUT: { up1:'https://pay.cakto.com.br/4agvypv_1397500', down:'https://pay.cakto.com.br/evdbx9s_1397508', up2:'https://pay.cakto.com.br/oyijbwo_1397501', up3:'https://pay.cakto.com.br/tuk2s5p_1397505' }, NEXT: { up1:'up2', down:'up2', up2:'up3', up3:'gracias' }, DECLINE: { up1:'downsell', down:'up2', up2:'up3', up3:'gracias' } };
