@@ -281,6 +281,27 @@ linear-gradient(#F4CE72,#F4CE72) bottom right/16px 2px no-repeat,linear-gradient
 .badge{font-family:Cinzel,Georgia,serif}
 .art{border-color:#6b5518}
 
+/* ===== conversion ===== */
+.fixbox,.echo,.d1,.won,.faq,.seal{position:relative;border-radius:20px;padding:16px;margin:14px 0;border:1px solid #3a4678;background:linear-gradient(180deg,rgba(26,36,78,.82),rgba(14,20,46,.9));text-align:center}
+.fixbox{border-color:#F4CE72;box-shadow:0 0 28px rgba(244,206,114,.22)}
+.fixbox b,.seal b{display:block;font:700 18px Cinzel,Georgia,serif;color:#F4CE72}
+.fixbox p{margin:6px 0 0;font:15px/1.4 system-ui,sans-serif;color:var(--ink)}
+.echo{text-align:left}.echo h4,.d1 h4,.won h4,.faq h4{margin:0 0 8px;font:800 13px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#F4CE72}
+.echo p{display:flex;gap:8px;align-items:flex-start;margin:8px 0 0;font:15px/1.4 system-ui,sans-serif}.echo p .ic{width:18px;height:18px;margin-top:1px;stroke-width:3.4}
+.d1{text-align:left}.d1 .q{font:700 16px/1.35 system-ui,sans-serif;margin:0 0 10px}
+.d1o{display:block;width:100%;text-align:left;margin-top:8px;padding:13px 14px;border-radius:14px;border:1.5px solid #3a4678;background:#0f1630;color:var(--ink);font:600 16px system-ui,sans-serif}
+.d1o.ok{border-color:#F4CE72;background:#2a2410;box-shadow:0 0 18px rgba(244,206,114,.4)}.d1o.bad{border-color:#d36a5a;background:#3a1a1c;opacity:.7}
+.d1m{margin:12px 0 0;font:15px/1.4 system-ui,sans-serif;color:#F4CE72}.d1m .btn{animation:none}
+.won{text-align:left}.won small{display:block;font:13px/1.35 system-ui,sans-serif;color:var(--mute);margin-bottom:6px}
+.wi{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #27315A;font:600 15px system-ui,sans-serif}
+.wc{flex:0 0 24px;height:24px;border-radius:50%;background:#F4CE72;display:grid;place-items:center}.wc .ic{width:13px;height:13px;color:#2b1c05;stroke-width:4.5}
+.price .l s{color:#d36a5a;margin-left:6px;text-decoration-thickness:2px}.price .v{font-family:Cinzel,Georgia,serif;color:#F4CE72;text-shadow:0 0 30px rgba(244,206,114,.45)}
+.price .pd{font:600 14px system-ui,sans-serif;color:var(--mute);margin-top:2px}
+.seal{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px}.seal .ic.big{width:30px;height:30px;margin:0;display:block}.seal b{font-size:15px}
+.faq{text-align:left}.faq details{border-top:1px solid #27315A;padding:10px 0}.faq summary{font:600 15px system-ui,sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary:after{content:"+";color:#F4CE72;font-weight:800}.faq details[open] summary:after{content:"–"}.faq details p{margin:8px 0 0;font:14px/1.45 system-ui,sans-serif;color:var(--mute)}
+.fixbox .ic.big{width:34px;height:34px}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet"></head>
 <body>
@@ -387,6 +408,13 @@ es:{
   vslCap:'Mira este video corto', chooseEra:'¿Por dónde quieres empezar?',
   bullets:['10 minutos al día, sin complicarte','Mapa interactivo que se ilumina cada día','Mini-quiz diario para fijar lo aprendido','También en PDF para imprimir'],
   bonusTitle:'Incluye tus 3 regalos',
+  resFixT:'Tu Ruta enciende lo que falta', resFix:'En 30 días, las épocas nubladas de tu mapa pasan a iluminadas, un día a la vez.',
+  echoT:'Tú nos contaste… y tu Ruta responde', echo:['Empiezas desde cero: cada día te dice exactamente qué leer.','Cada día trae un contexto breve para entender lo que lees.','Un día a la vez, con XP y racha para mantenerte constante.','Solo 10 minutos al día: cabe en tu rutina.'],
+  d1T:'Prueba el Día 1 ahora', d1Q:'Génesis 1 · ¿Qué creó Dios el primer día?', d1o:['La luz','Los animales','Al ser humano'],
+  d1ok:'¡Correcto! Así es cada día: leer, entender y fijar lo aprendido.', d1no:'Casi. En el primer día Dios dijo «Que haya luz». Prueba otra vez.', d1go:'Continuar mis 30 días',
+  wonT:'Regalos que ya ganaste', wonS:'Los ganaste en el juego. Se desbloquean con tu Ruta.', valLbl:'Valor del pack', perDay:'≈ {p} por día',
+  faqT:'Preguntas frecuentes',
+  faq:[['¿Y si no tengo tiempo?','Cada día toma unos 10 minutos. Puedes hacerlo en el bus, en la pausa del trabajo o antes de dormir.'],['¿Sirve si nunca leí la Biblia?','Sí. La ruta va en orden cronológico y cada día explica el contexto, así que no necesitas conocimientos previos.'],['¿Cómo recibo el acceso?','Llega a tu correo apenas se confirma el pago, con todo lo que necesitas para empezar el mismo día.'],['¿Y si no me gusta?','Tienes 7 días de garantía: si no es para ti, te devolvemos tu dinero.']],
   priceLabel:'Acceso hoy', cta:'Quiero mi ruta', guarantee:'Garantía de 7 días', secure:'Pago 100% seguro',
   bookTop:'RUTA DE LA PALABRA', bookMain:'La Biblia en 30 días',
   foot:'© Ruta de la Palabra · Términos · Privacidad'
@@ -428,6 +456,13 @@ en:{
   vslCap:'Watch this short video', chooseEra:'Where do you want to start?',
   bullets:['10 minutes a day, nothing complicated','Interactive map that lights up every day','Daily mini-quiz to lock in what you learn','Also in PDF to print'],
   bonusTitle:'Your 3 gifts are included',
+  resFixT:'Your Path lights up what is missing', resFix:'In 30 days, the cloudy eras on your map turn bright, one day at a time.',
+  echoT:'You told us… and your Path answers', echo:['You start from zero: each day tells you exactly what to read.','Each day brings short context so you understand what you read.','One day at a time, with XP and a streak to keep you consistent.','Only 10 minutes a day: it fits your routine.'],
+  d1T:'Try Day 1 now', d1Q:'Genesis 1 · What did God create on the first day?', d1o:['Light','The animals','Human beings'],
+  d1ok:'Correct! That is every day: read, understand, lock it in.', d1no:'Almost. On the first day God said “Let there be light.” Try again.', d1go:'Continue my 30 days',
+  wonT:'Gifts you already won', wonS:'You won them in the game. They unlock with your Path.', valLbl:'Pack value', perDay:'≈ {p} per day',
+  faqT:'Frequently asked questions',
+  faq:[['What if I have no time?','Each day takes about 10 minutes. Do it on the bus, on a work break or before bed.'],['Does it work if I have never read the Bible?','Yes. The path runs in chronological order and each day explains the context, so no prior knowledge is needed.'],['How do I get access?','It arrives in your email as soon as payment is confirmed, with everything you need to start the same day.'],['What if I do not like it?','You have a 7-day guarantee: if it is not for you, we refund your money.']],
   priceLabel:'Access today', cta:'I want my path', guarantee:'7-day guarantee', secure:'100% secure payment',
   bookTop:'THE WORD PATH', bookMain:'The Bible in 30 days',
   foot:'© The Word Path · Terms · Privacy'
@@ -450,6 +485,14 @@ const VOS = {
 const ERAS = ['creation','patriarchs','exodus','kings','prophets','jesus','church'];
 const ic = (n,c='') => `<svg class="ic ${c}"><use href="#i-${n}"/></svg>`;
 const ICON = {}; ['creation','patriarchs','exodus','kings','prophets','jesus','church'].forEach(k => ICON[k] = ic(k));
+const echoHTML = () => {
+  const sel = (S.ch||[]).slice(0,2).map(i => T.echo[i]).filter(Boolean);
+  const l = sel.length ? sel : [T.echo[3]];
+  return `<div class="echo"><h4>${ic('target')} ${esc(T.echoT)}</h4>${l.map(x=>`<p>${ic('check')} ${esc(x)}</p>`).join('')}</div>`;
+};
+const d1HTML = () => `<div class="d1"><h4>${ic('book')} ${esc(T.d1T)}</h4><p class="q">${esc(T.d1Q)}</p>
+  ${T.d1o.map((o,i)=>`<button type="button" class="d1o" data-k="${i===0?1:0}">${esc(o)}</button>`).join('')}
+  <p class="d1m" hidden></p></div>`;
 const CHEST = `<svg class="cf" viewBox="0 0 160 150" aria-hidden="true">
 <ellipse cx="80" cy="138" rx="62" ry="8" fill="#000" opacity=".35"/>
 <path class="beamo" d="M52 74L18 -10H142L108 74Z" fill="url(#gBeam)"/>
@@ -751,6 +794,7 @@ result(){
     <div class="panel"><h4>${ic('fog')} ${esc(T.fog)}</h4><p>${esc(fog)}</p>
       <p style="margin-top:8px;color:var(--mute)">${esc(gap ? tt('gap',{era:T.eras[gap]}) : T.noGap)}</p></div>
     <div class="panel"><h4>${ic('order')} ${esc(T.orderRes)}</h4><p>${esc(S.orderOK ? T.orderResOk : T.orderResBad)}</p></div>
+    <div class="fixbox">${ic('light','big')}<b>${esc(T.resFixT)}</b><p>${esc(T.resFix)}</p></div>
     <div class="stack" style="margin-top:14px">
       ${nextBtn(T.seeRoute)}
       <button class="btn ghost" data-a="share">${esc(T.share)}</button>
@@ -767,20 +811,28 @@ offer(){
   return `<section class="screen">
     <h2>${esc(T.offTitle)}</h2>
     <p class="sub" id="offsub">${esc(sub)}</p>
+    ${echoHTML()}
     ${video}
     <p class="hint" style="margin-bottom:2px">${esc(T.chooseEra)}</p>
     <div class="chips">${ERAS.map(e=>`<button data-a="era" data-e="${e}" class="${gap===e?'on':''}">${ICON[e]} ${esc(T.eras[e])}</button>`).join('')}</div>
     <div class="prod"><div class="book"><span>${esc(T.bookTop)}</span><b>${esc(T.bookMain)}</b>${ic('creation','bk')}</div>
       <div class="phone">${ERAS.slice(0,4).map(e=>`<span>${ICON[e]}</span>`).join('')}</div></div>
     <ul class="ticks">${T.bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>
-    <div class="panel"><h4>${ic('gift')} ${esc(T.bonusTitle)}</h4><p>${T.gifts.map(g=>'• '+esc(g)).join('<br>')}</p></div>
-    <div class="price"><div class="l">${esc(T.priceLabel)}</div><div class="v">${esc(fmtPrice())}</div></div>
+    ${d1HTML()}
+    <div class="won"><h4>${ic('gift')} ${esc(T.wonT)}</h4><small>${esc(T.wonS)}</small>
+      ${T.gifts.map((g,i)=>`<div class="wi"><span class="wc">${ic('check')}</span><span>${esc(g)}</span></div>`).join('')}</div>
+    <div class="price"><div class="l">${esc(T.valLbl)} <s>${esc(anchorVal())}</s></div><div class="v">${esc(fmtPrice())}</div>
+      <div class="pd">${esc(tt('perDay',{p:fmtN(C.price/30, C.price<100?2:0)}))}</div></div>
     <a class="btn gold" data-a="buy" href="${esc(checkoutUrl())}">${esc(T.cta)}</a>
-    <p class="fine">${ic('lock')} ${esc(T.secure)} · ${ic('shield')} ${esc(T.guarantee)}</p>
+    <div class="seal">${ic('shield','big')}<b>${esc(T.guarantee)}</b></div>
+    <p class="fine">${ic('lock')} ${esc(T.secure)}</p>
+    <div class="faq"><h4>${esc(T.faqT)}</h4>${T.faq.map(f=>`<details><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('')}</div>
     <p class="fine">${esc(T.foot)}</p>
   </section>`;
 }
 };
+const fmtN = (v,d) => { try { return new Intl.NumberFormat(C.loc,{style:'currency',currency:C.cur,currencyDisplay:'narrowSymbol',minimumFractionDigits:d,maximumFractionDigits:d}).format(v); } catch(e){ return v.toFixed(d); } };
+const anchorVal = () => { const o = C.price*2.5, m = Math.pow(10, Math.max(0, Math.floor(Math.log10(o)) - 1)); return fmtN(Math.round(o/m)*m, 0); };
 function checkoutUrl(){
   const base = CFG.CHECKOUT[CODE] || CFG.CHECKOUT.default;
   if (base === '#checkout' || base.startsWith('#')) return base;
@@ -886,6 +938,17 @@ app.addEventListener('click', e => {
     $('#offsub').textContent = tt('offSub', {era:T.eras[S.startEra]}); sfx.tap(); return;
   }
   if (a === 'buy') { track('checkout_click', {price:C.price, cur:C.cur}); }
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('.d1o'); if (!b) return;
+  const box = b.closest('.d1'), m = box.querySelector('.d1m');
+  if (b.dataset.k === '1') {
+    box.querySelectorAll('.d1o').forEach(x => x.disabled = true); b.classList.add('ok'); buzz(20); sfx.ok(); confetti(22);
+    const a = document.querySelector('a[data-a="buy"]');
+    m.innerHTML = esc(T.d1ok) + '<a class="btn gold" style="margin-top:10px" href="' + esc(a ? a.href : '#') + '">' + esc(T.d1go) + '</a>';
+    track('day1_ok');
+  } else { b.classList.add('bad'); b.disabled = true; m.textContent = T.d1no; }
+  m.hidden = false;
 });
 $('#stickyCta').addEventListener('click', () => track('checkout_click', {price:C.price, cur:C.cur, sticky:1}));
 $('#ctry').addEventListener('change', e => { setCountry(e.target.value, true); track('country_change'); });
